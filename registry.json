@@ -1,0 +1,30 @@
+[
+  {
+    "name": "fluid-sizing",
+    "description": "Viewport-proportional clamp() values for font/spacing. Consistent across containers, WCAG-compliant, zero deps.",
+    "path": "skills/fluid-sizing",
+    "tags": ["css", "typography", "spacing", "responsive"],
+    "version": "1.0.0"
+  },
+  {
+    "name": "skill-library",
+    "description": "Creates, maintains, and publishes a personal Claude Code skills library on GitHub with an npx CLI installer.",
+    "path": "skills/skill-library",
+    "tags": ["tooling", "cli", "github", "skills"],
+    "version": "1.0.0"
+  },
+  {
+    "name": "emil-design-eng",
+    "description": "Emil Kowalski's philosophy on UI polish, component design, animation decisions, and invisible details.",
+    "path": "skills/emil-design-eng",
+    "tags": ["ui", "animation", "design", "polish"],
+    "version": "1.0.0"
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "description": "UI/UX design intelligence. 67 styles, 96 palettes, 57 font pairings, 25 charts, 13 stacks.",
+    "path": "skills/ui-ux-pro-max",
+    "tags": ["ui", "ux", "design", "components", "tailwind", "shadcn"],
+    "version": "1.0.0"
+  }
+]
