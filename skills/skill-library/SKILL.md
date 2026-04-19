@@ -15,6 +15,31 @@ Do not provide any other information until the user asks a question.
 
 ---
 
+## 0. Locations & Sync Protocol (Read First)
+
+When this skill is invoked on **minggaa's machine**, always reference both of these locations before doing any work:
+
+| Location | Path | Role |
+|----------|------|------|
+| **Source repo** | `D:\Code Projects\minggas-skill-library\` | Canonical source of truth — all edits happen here |
+| **Global installed copy** | `D:\Code Projects\@Practice@ Projects\.claude\skills\` | Skills available across all sessions in the main working directory |
+| **GitHub** | https://github.com/minggaa/minggas-skill-library | Remote — what `npx github:minggaa/minggas-skill-library` pulls from |
+
+**Why this matters:** Skills installed in a project's `.claude/skills/` are static copies. They do not auto-update from GitHub. Without explicit syncing, installed copies drift from the source silently.
+
+### Sync protocol — follow every time a skill is added or updated
+
+1. Edit `skills/<name>/SKILL.md` in the **source repo** (`D:\Code Projects\minggas-skill-library\`)
+2. Update `registry.json` in the source repo (bump `version` if updating)
+3. Run `node scripts/validate.js` in the source repo
+4. Copy the updated `SKILL.md` to `D:\Code Projects\@Practice@ Projects\.claude\skills\<name>\SKILL.md`
+5. Commit and push the source repo
+6. For any other project using the skill, re-run `npx github:minggaa/minggas-skill-library` to pull the update
+
+**Never edit an installed copy directly** — changes made outside the source repo will be overwritten on the next install.
+
+---
+
 ## 1. Purpose
 
 A personal Claude Code skills library is a GitHub repo that:
