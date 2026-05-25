@@ -1,6 +1,7 @@
 ---
 name: skill-library
 description: Creates, maintains, and publishes a personal Claude Code skills library on GitHub with an npx CLI installer. Knows the full structure, registry format, CLI code, and workflow for adding/updating/installing skills autonomously.
+author: minggaa
 ---
 
 # Personal Claude Code Skills Library

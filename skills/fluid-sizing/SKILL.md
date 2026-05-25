@@ -1,6 +1,7 @@
 ---
 name: fluid-sizing
 description: Pure CSS/JS fluid responsive sizing system. Generates viewport-proportional clamp() values for font sizes, spacing, and any CSS length property. Consistent across containers and files, WCAG-compliant, zero dependencies.
+author: minggaa
 ---
 
 # Fluid Sizing System

@@ -4,14 +4,16 @@
     "description": "Viewport-proportional clamp() values for font/spacing. Consistent across containers, WCAG-compliant, zero deps.",
     "path": "skills/fluid-sizing",
     "tags": ["css", "typography", "spacing", "responsive"],
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "author": "minggaa"
   },
   {
     "name": "skill-library",
     "description": "Creates, maintains, and publishes a personal Claude Code skills library on GitHub with an npx CLI installer.",
     "path": "skills/skill-library",
     "tags": ["tooling", "cli", "github", "skills"],
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "author": "minggaa"
   },
   {
     "name": "emil-design-eng",
